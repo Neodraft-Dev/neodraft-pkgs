@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "generated": "2026-12-04T02:40:45Z",
+  "generated": "2026-12-04T08:46:41Z",
   "packages": [
     {
       "id": "hello-shapes",
@@ -14,6 +14,12 @@
           "url": "https://github.com/Neodraft-Dev/neodraft-pkgs/releases/download/hello-shapes-v1.0.0/hello-shapes-1.0.0.doodle",
           "sha256": "e93347a03f787d02e100841b1a6e802d45feafbe414b85e65be81e86abe46561",
           "neodraft": ">=0.1.0 <1.0.0"
+        },
+        {
+          "version": "1.0.1",
+          "url": "https://github.com/Neodraft-Dev/neodraft-pkgs/releases/download/hello-shapes-v1.0.1/hello-shapes-1.0.1.doodle",
+          "sha256": "5f389b7d4d8350d87790641b94789dabe665fb363375bbe955142d245fb486ba",
+          "neodraft": ">=0.1.0 <2.0.0"
         }
       ]
     }
