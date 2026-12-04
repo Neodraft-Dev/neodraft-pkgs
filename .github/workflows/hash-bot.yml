@@ -2,7 +2,7 @@ name: hash-bot
 on: pull_request
 permissions: { contents: read }
 jobs:
-  check:
+  hash-bot:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
