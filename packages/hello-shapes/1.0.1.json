@@ -1,0 +1,6 @@
+{
+  "version": "1.0.1",
+  "url": "https://github.com/Neodraft-Dev/neodraft-pkgs/releases/download/hello-shapes-v1.0.1/hello-shapes-1.0.1.doodle",
+  "sha256": "5f389b7d4d8350d87790641b94789dabe665fb363375bbe955142d245fb486ba",
+  "neodraft": ">=0.1.0 <2.0.0"
+}
