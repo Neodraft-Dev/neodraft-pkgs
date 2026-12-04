@@ -1,0 +1,18 @@
+name: index-bot
+on:
+  push:
+    branches: [main]
+    paths: ["packages/**"]
+permissions: { contents: write }
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -I tools/registry.py index .
+      - run: |
+          git config user.name "neodraft-index-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          if ! git diff --cached --quiet; then git commit -m "Update index.json"; git push; fi

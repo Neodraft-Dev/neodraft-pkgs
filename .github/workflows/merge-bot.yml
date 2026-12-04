@@ -1,0 +1,14 @@
+name: merge-bot
+# Turns on auto-merge. Branch protection on main requires schema-bot, owner-bot and hash-bot,
+# so GitHub merges only after all three pass. This workflow never checks out or runs PR code.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions: { contents: write, pull-requests: write }
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge "${{ github.event.pull_request.number }}" --repo "${{ github.repository }}" --squash --auto

@@ -1,0 +1,7 @@
+{
+  "id": "hello-shapes",
+  "name": "Hello Shapes",
+  "kind": "doodle",
+  "description": "Area and perimeter blocks. An example Doodle.",
+  "owners": ["turtle170"]
+}
