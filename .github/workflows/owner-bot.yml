@@ -6,9 +6,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { path: trusted, ref: ${{ github.event.pull_request.base.sha }} }
+        with:
+          path: trusted
+          ref: ${{ github.event.pull_request.base.sha }}
       - uses: actions/checkout@v4
-        with: { path: pr, ref: ${{ github.event.pull_request.head.sha }}, fetch-depth: 0, persist-credentials: false }
+        with:
+          path: pr
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
       - name: What changed
         run: git -C pr diff --name-status ${{ github.event.pull_request.base.sha }}...HEAD > changes.tsv && cat changes.tsv
       - run: python3 -I trusted/tools/registry.py owner changes.tsv trusted pr "${{ github.event.pull_request.user.login }}"
