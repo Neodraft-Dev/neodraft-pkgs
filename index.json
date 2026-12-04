@@ -1,5 +1,21 @@
 {
   "format": 1,
-  "generated": "2026-12-04T02:40:16Z",
-  "packages": []
+  "generated": "2026-12-04T02:40:45Z",
+  "packages": [
+    {
+      "id": "hello-shapes",
+      "name": "Hello Shapes",
+      "kind": "doodle",
+      "description": "Area and perimeter blocks. An example Doodle.",
+      "author": "turtle170",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/Neodraft-Dev/neodraft-pkgs/releases/download/hello-shapes-v1.0.0/hello-shapes-1.0.0.doodle",
+          "sha256": "e93347a03f787d02e100841b1a6e802d45feafbe414b85e65be81e86abe46561",
+          "neodraft": ">=0.1.0 <1.0.0"
+        }
+      ]
+    }
+  ]
 }
