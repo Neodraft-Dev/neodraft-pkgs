@@ -15,7 +15,7 @@ Neodraft downloads `index.json` only when someone opens **Browse community packa
    - `packages/<id>/<version>.json`:
      ```json
      { "version": "1.0.0", "url": "https://github.com/you/hello-shapes/releases/download/v1.0.0/hello-shapes.doodle",
-       "sha256": "<shasum -a 256 hello-shapes.doodle>", "neodraft": ">=0.1.0 <1.0.0" }
+       "sha256": "<shasum -a 256 hello-shapes.doodle>", "neodraft": ">=0.1.0 <2.0.0" }
      ```
 3. The bots do the rest:
 
@@ -32,7 +32,7 @@ Neodraft also scans every package on the person's computer before loading it and
 ## Repository settings (one-time, free)
 
 - Settings → General: **Allow auto-merge** on, squash merging only.
-- Branch protection for `main`: require the status checks `schema-bot / check`, `owner-bot / check` and `hash-bot / check`, and require branches to be up to date.
+- Branch protection for `main`: require the status checks `schema-bot`, `owner-bot` and `hash-bot` (the job names), and require branches to be up to date.
 - Actions → General → Workflow permissions: read and write (for index-bot).
 
 Format details: see https://neodraft.pages.dev/docs/packages.html.
